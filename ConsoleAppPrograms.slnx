@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="FibonacciSeries/FibonacciSeries.csproj" />
+  <Project Path="Max_In_Array/Max_In_Array.csproj" />
+  <Project Path="PrimeNumber/PrimeNumber.csproj" />
+  <Project Path="StringReverse/StringReverse.csproj" />
+  <Project Path="VowelConsonant/VowelConsonant.csproj" />
+</Solution>
